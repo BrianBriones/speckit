@@ -1,0 +1,44 @@
+[
+  {
+    "id": "mediterranean",
+    "name": "Dieta Mediterrània",
+    "description": "Basada en fruites, verdures, cereals integrals, llegums, peix i oli d'oliva. Ideal per a mantenir el pes amb salut cardiovascular.",
+    "goal": "maintain",
+    "caloriesPerDay": 2000,
+    "macros": { "protein": 20, "carbs": 50, "fat": 30 },
+    "meals": [
+      { "id": "overnight-oats", "name": "Porridge d'avena amb fruita" },
+      { "id": "grilled-salmon", "name": "Salmó a la planxa amb verdures" },
+      { "id": "greek-salad", "name": "Amanida grega" },
+      { "id": "hummus-veggies", "name": "Hummus amb verduretes" }
+    ]
+  },
+  {
+    "id": "low-calorie",
+    "name": "Dieta Hipocalòrica",
+    "description": "Redueix la ingesta calòrica de forma saludable sense eliminar nutrients essencials. Orientada a la pèrdua de pes gradual i sostenible.",
+    "goal": "lose_weight",
+    "caloriesPerDay": 1500,
+    "macros": { "protein": 30, "carbs": 40, "fat": 30 },
+    "meals": [
+      { "id": "scrambled-eggs", "name": "Ous remenats amb espinacs" },
+      { "id": "chicken-salad", "name": "Amanida de pollastre" },
+      { "id": "vegetable-soup", "name": "Sopa de verdures" },
+      { "id": "apple-almonds", "name": "Poma amb ametlles" }
+    ]
+  },
+  {
+    "id": "high-protein",
+    "name": "Dieta Alta en Proteïna",
+    "description": "Maximitza la ingesta de proteïnes per afavorir el creixement muscular. Ideal per a persones que fan entrenament de força.",
+    "goal": "gain_muscle",
+    "caloriesPerDay": 2800,
+    "macros": { "protein": 40, "carbs": 35, "fat": 25 },
+    "meals": [
+      { "id": "protein-omelette", "name": "Truita de clara d'ou amb formatge" },
+      { "id": "chicken-rice", "name": "Pit de pollastre amb arròs integral" },
+      { "id": "tuna-pasta", "name": "Pasta integral amb tonyina" },
+      { "id": "greek-yogurt", "name": "Iogurt grec amb nous i mel" }
+    ]
+  }
+]

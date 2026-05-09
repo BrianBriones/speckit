@@ -1,0 +1,110 @@
+[
+  {
+    "id": "overnight-oats",
+    "name": "Porridge d'avena amb fruita",
+    "category": "breakfast",
+    "calories": 350,
+    "ingredients": ["80g flocs d'avena", "250ml llet vegetal", "1 plàtan", "50g maduixes", "1 cullerada de mel"],
+    "prepTime": 5,
+    "tags": ["vegan", "high-fiber", "quick"]
+  },
+  {
+    "id": "scrambled-eggs",
+    "name": "Ous remenats amb espinacs",
+    "category": "breakfast",
+    "calories": 280,
+    "ingredients": ["3 ous", "100g espinacs frescos", "1 cullerada d'oli d'oliva", "sal i pebre"],
+    "prepTime": 10,
+    "tags": ["high-protein", "low-carb", "quick"]
+  },
+  {
+    "id": "protein-omelette",
+    "name": "Truita de clara d'ou amb formatge",
+    "category": "breakfast",
+    "calories": 320,
+    "ingredients": ["4 clares d'ou", "2 ous sencers", "30g formatge baix en greix", "mitja ceba", "pebre verd"],
+    "prepTime": 12,
+    "tags": ["high-protein", "low-carb"]
+  },
+  {
+    "id": "grilled-salmon",
+    "name": "Salmó a la planxa amb verdures",
+    "category": "lunch",
+    "calories": 480,
+    "ingredients": ["200g salmó fresc", "150g bròquil", "100g pastanaga", "1 cullerada d'oli d'oliva", "llimona"],
+    "prepTime": 20,
+    "tags": ["high-protein", "omega-3", "gluten-free"]
+  },
+  {
+    "id": "chicken-salad",
+    "name": "Amanida de pollastre",
+    "category": "lunch",
+    "calories": 380,
+    "ingredients": ["150g pit de pollastre a la planxa", "100g enciam", "1 tomàquet", "1/2 alvocat", "suc de llimona"],
+    "prepTime": 15,
+    "tags": ["high-protein", "low-carb", "gluten-free"]
+  },
+  {
+    "id": "chicken-rice",
+    "name": "Pit de pollastre amb arròs integral",
+    "category": "lunch",
+    "calories": 550,
+    "ingredients": ["200g pit de pollastre", "150g arròs integral cuit", "50g pebrot", "espècies al gust"],
+    "prepTime": 25,
+    "tags": ["high-protein", "meal-prep"]
+  },
+  {
+    "id": "greek-salad",
+    "name": "Amanida grega",
+    "category": "lunch",
+    "calories": 320,
+    "ingredients": ["200g tomàquet", "1 cogombre", "80g formatge feta", "50g olives negres", "oli d'oliva", "orègam"],
+    "prepTime": 10,
+    "tags": ["vegetarian", "mediterranean", "quick"]
+  },
+  {
+    "id": "vegetable-soup",
+    "name": "Sopa de verdures",
+    "category": "dinner",
+    "calories": 220,
+    "ingredients": ["1 carbassó", "1 pastanaga", "1 ceba", "2 patates petites", "brou de verdures", "farigola"],
+    "prepTime": 30,
+    "tags": ["vegan", "low-calorie", "comfort-food"]
+  },
+  {
+    "id": "tuna-pasta",
+    "name": "Pasta integral amb tonyina",
+    "category": "dinner",
+    "calories": 490,
+    "ingredients": ["120g pasta integral", "1 llauna de tonyina", "1 tomàquet", "oli d'oliva", "alfàbrega"],
+    "prepTime": 20,
+    "tags": ["high-protein", "meal-prep"]
+  },
+  {
+    "id": "hummus-veggies",
+    "name": "Hummus amb verduretes",
+    "category": "snack",
+    "calories": 180,
+    "ingredients": ["80g hummus", "1 pastanaga", "1 api", "1 cogombre"],
+    "prepTime": 5,
+    "tags": ["vegan", "high-fiber", "quick"]
+  },
+  {
+    "id": "apple-almonds",
+    "name": "Poma amb ametlles",
+    "category": "snack",
+    "calories": 200,
+    "ingredients": ["1 poma mitja", "30g ametlles crues"],
+    "prepTime": 2,
+    "tags": ["vegan", "low-carb", "quick"]
+  },
+  {
+    "id": "greek-yogurt",
+    "name": "Iogurt grec amb nous i mel",
+    "category": "snack",
+    "calories": 250,
+    "ingredients": ["200g iogurt grec 0%", "30g nous", "1 cullerada de mel"],
+    "prepTime": 3,
+    "tags": ["high-protein", "vegetarian", "quick"]
+  }
+]
